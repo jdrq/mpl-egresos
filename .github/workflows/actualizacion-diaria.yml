@@ -1,0 +1,62 @@
+# Actualización diaria de los 6 archivos de EGRESOS del MEF (MPL), en la nube.
+# Descarga -> valida 6/6 -> sube a Git (GitHub Pages se actualiza solo).
+# Si algo falla, la corrida queda en rojo y GitHub avisa por correo al dueño del repo.
+#
+# Lo dispara cron-job.org todos los días a las 7:30 a.m. (hora de Lima) llamando a la API
+# de GitHub (workflow_dispatch). No usa "schedule" de GitHub porque se retrasa o se salta corridas.
+# Prueba manual: Actions -> "Actualización diaria MEF egresos" -> Run workflow
+#   (desmarcar "publicar" para descargar y validar SIN subir nada al repo).
+name: Actualización diaria MEF egresos
+
+on:
+  workflow_dispatch:
+    inputs:
+      publicar:
+        description: "Subir los archivos al repo (desmarcar para solo probar)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizacion-diaria
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20        # red de seguridad de todo el job
+    steps:
+      - name: Traer el repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar Playwright y Chromium
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
+
+      - name: Descargar, validar y subir
+        timeout-minutes: 15    # si el MEF se cuelga, se corta y se avisa
+        env:
+          PUBLICAR: ${{ github.event.inputs.publicar }}
+        run: |
+          if [ "$PUBLICAR" = "false" ]; then
+            python scripts/descargar_xls_mef_egresos_lamb.py --headless --sin-pausa --nogh
+          else
+            python scripts/descargar_xls_mef_egresos_lamb.py --headless --sin-pausa
+          fi
+
+      - name: Guardar capturas de error
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: capturas-error
+          path: error_*.png
+          if-no-files-found: ignore
+          retention-days: 14

@@ -92,7 +92,7 @@ RAIZ            = Path(__file__).resolve().parent.parent
 CARPETA_DESTINO = RAIZ / "xls"  # el index.html hace fetch("xls/archivo.xls")
 PERU            = timezone(timedelta(hours=-5))
 EN_ACTIONS      = os.environ.get("GITHUB_ACTIONS") == "true"
-ANIO            = "2026"
+ANIO            = "2026"   # FIJO a proposito: se cambia a mano en enero, junto con el dashboard
 URL_BASE        = (
     f"https://apps5.mineco.gob.pe/transparencia/Navegador/"
     f"default.aspx?y={ANIO}&ap=Proyecto"
@@ -604,6 +604,15 @@ def intentar(page, nombre, fn, intentos=2):
     raise ultimo
 
 
+def avisar_si_anio_desfasado():
+    """El año de consulta es FIJO a proposito (el cambio de año del dashboard se hace a mano).
+    Si el calendario ya paso a otro año, lo deja escrito en el log de cada corrida."""
+    hoy = datetime.now(PERU).year
+    if int(ANIO) != hoy:
+        print(f"[AVISO] El script consulta el año {ANIO} pero ya estamos en {hoy}. "
+              f"Cuando el dashboard este listo para {hoy}, cambia ANIO en este script.")
+
+
 def main():
     args = sys.argv[1:]
     hacer_push = "--nogh" not in args
@@ -619,6 +628,7 @@ def main():
     print("=" * 60)
 
     CARPETA_DESTINO.mkdir(exist_ok=True)
+    avisar_si_anio_desfasado()
 
     if solo_push:
         print("Modo --push: solo haciendo commit+push de xls/ existente")

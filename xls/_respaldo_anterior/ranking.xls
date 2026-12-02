@@ -144,7 +144,7 @@ body
 </style><body>
 	<table id="hd">
 		<tr>
-			<td colspan="9"><div class='title'><img src='../Images/Transparencia.gif' alt='' height='40' /><br /><br />Consulta Amigable</div><div class='subtitle'>Consulta de Ejecución del Gasto</div><br /><div class='fecha'>Fecha de la Consulta: 27-noviembre-2026</div><br /><b>Año de Ejecución: <span class='value'>2026</span><br />Incluye: <span class='value'>Sólo Proyectos</span></b></td>
+			<td colspan="9"><div class='title'><img src='../Images/Transparencia.gif' alt='' height='40' /><br /><br />Consulta Amigable</div><div class='subtitle'>Consulta de Ejecución del Gasto</div><br /><div class='fecha'>Fecha de la Consulta: 02-diciembre-2026</div><br /><b>Año de Ejecución: <span class='value'>2026</span><br />Incluye: <span class='value'>Sólo Proyectos</span></b></td>
 		</tr>
 	</table>
 	
@@ -163,24 +163,24 @@ body
                             48,594,496,937
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            78,411,906,108
+                            78,514,991,041
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            72,198,531,458
+                            72,965,182,498
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            62,579,262,185
+                            63,712,851,640
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            58,015,161,339
+                            59,165,175,419
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            53,120,962,171
+                            54,488,199,668
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            51,272,553,779
+                            52,343,665,870
                         </td>
-                        <td align="right" style="width: 50px; white-space: nowrap">&nbsp;67.7</td>
+                        <td align="right" style="width: 50px; white-space: nowrap">&nbsp;69.4</td>
                     </tr>
                 
                     <tr align="right" class="alt">
@@ -195,24 +195,24 @@ body
                             14,579,409,942
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="11">
-                            34,980,173,428
+                            35,067,475,264
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="12">
-                            31,666,033,479
+                            31,905,688,028
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="13">
-                            25,818,875,520
+                            26,229,014,160
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="14">
-                            23,633,498,869
+                            24,077,096,652
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="15">
-                            20,614,437,934
+                            21,057,680,754
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="16">
-                            19,716,371,404
+                            20,082,453,503
                         </td>
-                        <td align="right" style="width: 50px; white-space: nowrap" tabindex="17">&nbsp;58.9</td>
+                        <td align="right" style="width: 50px; white-space: nowrap" tabindex="17">&nbsp;60.0</td>
                     </tr>
                 
                     <tr align="right">
@@ -228,62 +228,30 @@ body
                             14,579,409,942
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            34,977,529,307
+                            35,064,831,143
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            31,663,615,699
+                            31,903,270,248
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            25,816,458,140
+                            26,226,596,779
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            23,631,081,489
+                            24,074,679,271
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            20,612,028,552
+                            21,055,271,372
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            19,713,962,022
+                            20,080,044,121
                         </td>
-                        <td align="right" style="width: 50px; white-space: nowrap">&nbsp;58.9</td>
-                    </tr>
-                
-                    <tr align="right" class="alt">
-                        
-                        <td align="left" style="font-size: 7pt; width: auto" tabindex="9">
-                            Departamento 14: LAMBAYEQUE
-                            
-                            
-                            
-                        </td>
-                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="10">
-                            188,653,665
-                        </td>
-                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="11">
-                            521,348,407
-                        </td>
-                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="12">
-                            464,297,304
-                        </td>
-                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="13">
-                            397,232,280
-                        </td>
-                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="14">
-                            342,009,911
-                        </td>
-                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="15">
-                            303,456,256
-                        </td>
-                        <td align="right" style="width: 100px; white-space: nowrap" tabindex="16">
-                            301,095,345
-                        </td>
-                        <td align="right" style="width: 50px; white-space: nowrap" tabindex="17">&nbsp;58.2</td>
+                        <td align="right" style="width: 50px; white-space: nowrap">&nbsp;60.0</td>
                     </tr>
                 
                     </table>
                 <table id="ctl00_CPH1_Mt0" class="MapTable" style="width:100%;">
 		<tr id="ctl00_CPH1_Mt0_Row0">
-			<td id="ctl00_CPH1_Mt0_td1" title="Concepto" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td1&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="cursor:hand;">Municipalidad</td><td id="ctl00_CPH1_Mt0_td2" title="Presupuesto Institucional de Apertura" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td2&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;white-space:nowrap;cursor:hand;">PIA</td><td id="ctl00_CPH1_Mt0_td3" title="Presupuesto Institucional Modificado" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td3&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;white-space:nowrap;cursor:hand;">PIM</td><td id="ctl00_CPH1_Mt0_td9" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td9&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;cursor:hand;">Certificación</td><td id="ctl00_CPH1_Mt0_td4" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td4&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;cursor:hand;">Compromiso Anual</td><td id="ctl00_CPH1_Mt0_TableCell1" title="Ejecución de Gastos en las diferentes fases" colspan="3">
+			<td id="ctl00_CPH1_Mt0_td1" title="Concepto" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td1&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="cursor:hand;">Departamento</td><td id="ctl00_CPH1_Mt0_td2" title="Presupuesto Institucional de Apertura" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td2&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;white-space:nowrap;cursor:hand;">PIA</td><td id="ctl00_CPH1_Mt0_td3" title="Presupuesto Institucional Modificado" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td3&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;white-space:nowrap;cursor:hand;">PIM</td><td id="ctl00_CPH1_Mt0_td9" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td9&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;cursor:hand;">Certificación</td><td id="ctl00_CPH1_Mt0_td4" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td4&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:100px;cursor:hand;">Compromiso Anual</td><td id="ctl00_CPH1_Mt0_TableCell1" title="Ejecución de Gastos en las diferentes fases" colspan="3">
                                 Ejecución
                                 </td><td id="ctl00_CPH1_Mt0_td8" rowspan="2" onclick="__doPostBack(&#39;ctl00$CPH1$Mt0$td8&#39;,&#39;&#39;)" onmouseover="this.style.backgroundColor = &#39;#568AC1&#39;;" onmouseout="this.style.backgroundColor = &#39;&#39;;" style="width:50px;cursor:hand;">Avance %&nbsp;
                             </td>
@@ -296,1294 +264,852 @@ body
 	</table>
                             <table class="Data" cellspacing="0" cellpadding="1">
                         
-                            <tr id="tr0" onclick='kCod="301212";tr_clk(0, this)'
+                            <tr id="tr0" onclick='kCod="01";tr_clk(0, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left" style="width: auto">
-                                    140101-301212: MUNICIPALIDAD PROVINCIAL DE CHICLAYO
+                                    01: AMAZONAS
                                     
                                 </td>
                                 <td style="white-space: nowrap; width: 100px">
-                                    24,788,128
+                                    280,146,836
                                 </td>
                                 <td style="white-space: nowrap; width: 100px">
-                                    35,523,228
+                                    589,404,575
                                 </td>
                                 <td style="white-space: nowrap; width: 100px">
-                                    31,976,203
+                                    568,095,441
                                 </td>
                                 <td style="white-space: nowrap; width: 100px">
-                                    31,932,437
+                                    493,256,798
                                 </td>
                                 <td style="white-space: nowrap; width: 100px">
-                                    30,264,133
+                                    454,273,617
                                 </td>
                                 <td style="white-space: nowrap; width: 100px">
-                                    29,613,077
+                                    418,013,706
                                 </td>
                                 <td style="white-space: nowrap; width: 100px">
-                                    29,310,276
+                                    412,963,474
                                 </td>
                                 <td style="white-space: nowrap; width: 50px">&nbsp;
-                                    83.4
+                                    70.9
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr1" onclick='kCod="301213";tr_clk(1, this)'
+                            <tr class="alt" id="tr1" onclick='kCod="02";tr_clk(1, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140102-301213: MUNICIPALIDAD DISTRITAL DE CHONGOYAPE
+                                    02: ANCASH
                                     
                                 </td>
                                 <td>
-                                    100,000
+                                    1,565,743,042
                                 </td>
                                 <td>
-                                    2,510,146
+                                    3,834,928,187
                                 </td>
                                 <td>
-                                    2,466,010
+                                    3,575,823,362
                                 </td>
                                 <td>
-                                    2,311,431
+                                    2,545,112,108
                                 </td>
                                 <td>
-                                    2,311,431
+                                    2,406,307,520
                                 </td>
                                 <td>
-                                    1,800,413
+                                    1,894,763,767
                                 </td>
                                 <td>
-                                    1,800,113
+                                    1,800,666,342
                                 </td>
                                 <td>&nbsp;
-                                    71.7
+                                    49.4
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr2" onclick='kCod="301214";tr_clk(2, this)'
+                            <tr class="alt" id="tr2" onclick='kCod="03";tr_clk(2, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140103-301214: MUNICIPALIDAD DISTRITAL DE ETEN
+                                    03: APURIMAC
                                     
                                 </td>
                                 <td>
-                                    162,606
+                                    458,780,812
                                 </td>
                                 <td>
-                                    10,603,602
+                                    1,666,120,261
                                 </td>
                                 <td>
-                                    10,350,414
+                                    1,439,210,653
                                 </td>
                                 <td>
-                                    10,350,414
+                                    1,094,795,943
                                 </td>
                                 <td>
-                                    7,916,442
+                                    1,018,508,676
                                 </td>
                                 <td>
-                                    7,777,345
+                                    890,468,508
                                 </td>
                                 <td>
-                                    7,777,345
+                                    852,586,561
                                 </td>
                                 <td>&nbsp;
-                                    73.3
+                                    53.4
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr3" onclick='kCod="301215";tr_clk(3, this)'
+                            <tr class="alt" id="tr3" onclick='kCod="04";tr_clk(3, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140104-301215: MUNICIPALIDAD DISTRITAL DE ETEN PUERTO
+                                    04: AREQUIPA
                                     
                                 </td>
                                 <td>
-                                    0
+                                    945,445,227
                                 </td>
                                 <td>
-                                    2,737,039
+                                    2,221,586,216
                                 </td>
                                 <td>
-                                    2,499,210
+                                    2,051,464,253
                                 </td>
                                 <td>
-                                    715,878
+                                    1,699,106,288
                                 </td>
                                 <td>
-                                    715,878
+                                    1,590,363,693
                                 </td>
                                 <td>
-                                    579,734
+                                    1,425,203,431
                                 </td>
                                 <td>
-                                    566,518
+                                    1,319,495,108
                                 </td>
                                 <td>&nbsp;
-                                    21.2
+                                    64.2
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr4" onclick='kCod="301216";tr_clk(4, this)'
+                            <tr class="alt" id="tr4" onclick='kCod="05";tr_clk(4, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140105-301216: MUNICIPALIDAD DISTRITAL DE JOSE LEONARDO ORTIZ
+                                    05: AYACUCHO
                                     
                                 </td>
                                 <td>
-                                    5,071,821
+                                    284,971,390
                                 </td>
                                 <td>
-                                    36,863,853
+                                    990,082,720
                                 </td>
                                 <td>
-                                    35,906,609
+                                    884,128,688
                                 </td>
                                 <td>
-                                    33,939,007
+                                    731,352,436
                                 </td>
                                 <td>
-                                    26,110,438
+                                    627,131,801
                                 </td>
                                 <td>
-                                    25,744,365
+                                    583,414,863
                                 </td>
                                 <td>
-                                    25,216,056
+                                    552,733,542
                                 </td>
                                 <td>&nbsp;
-                                    69.8
+                                    58.9
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr5" onclick='kCod="301217";tr_clk(5, this)'
+                            <tr class="alt" id="tr5" onclick='kCod="06";tr_clk(5, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140106-301217: MUNICIPALIDAD DISTRITAL DE LA VICTORIA
+                                    06: CAJAMARCA
                                     
                                 </td>
                                 <td>
-                                    16,707,627
+                                    846,278,512
                                 </td>
                                 <td>
-                                    35,254,912
+                                    2,665,877,855
                                 </td>
                                 <td>
-                                    31,069,541
+                                    2,413,616,280
                                 </td>
                                 <td>
-                                    31,030,886
+                                    1,910,303,878
                                 </td>
                                 <td>
-                                    31,005,478
+                                    1,701,734,122
                                 </td>
                                 <td>
-                                    23,997,941
+                                    1,526,852,973
                                 </td>
                                 <td>
-                                    23,670,629
+                                    1,430,995,150
                                 </td>
                                 <td>&nbsp;
-                                    68.1
+                                    57.3
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr6" onclick='kCod="301218";tr_clk(6, this)'
+                            <tr class="alt" id="tr6" onclick='kCod="07";tr_clk(6, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140107-301218: MUNICIPALIDAD DISTRITAL DE LAGUNAS
+                                    07: PROVINCIA CONSTITUCIONAL DEL CALLAO
                                     
                                 </td>
                                 <td>
-                                    9,356,561
+                                    119,922,801
                                 </td>
                                 <td>
-                                    16,987,047
+                                    209,751,065
                                 </td>
                                 <td>
-                                    14,761,489
+                                    186,661,399
                                 </td>
                                 <td>
-                                    11,894,605
+                                    145,948,596
                                 </td>
                                 <td>
-                                    11,894,605
+                                    142,314,763
                                 </td>
                                 <td>
-                                    11,839,892
+                                    107,526,765
                                 </td>
                                 <td>
-                                    11,839,068
+                                    107,097,869
                                 </td>
                                 <td>&nbsp;
-                                    69.7
+                                    51.3
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr7" onclick='kCod="301219";tr_clk(7, this)'
+                            <tr class="alt" id="tr7" onclick='kCod="08";tr_clk(7, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140108-301219: MUNICIPALIDAD DISTRITAL DE MONSEFU
+                                    08: CUSCO
                                     
                                 </td>
                                 <td>
-                                    2,660,787
+                                    2,104,564,327
                                 </td>
                                 <td>
-                                    4,104,554
+                                    3,193,345,773
                                 </td>
                                 <td>
-                                    3,358,420
+                                    2,914,765,085
                                 </td>
                                 <td>
-                                    3,280,300
+                                    2,652,968,588
                                 </td>
                                 <td>
-                                    3,191,113
+                                    2,588,196,360
                                 </td>
                                 <td>
-                                    3,180,513
+                                    2,296,098,170
                                 </td>
                                 <td>
-                                    3,180,313
+                                    2,210,124,930
                                 </td>
                                 <td>&nbsp;
-                                    77.5
+                                    71.9
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr8" onclick='kCod="301220";tr_clk(8, this)'
+                            <tr class="alt" id="tr8" onclick='kCod="09";tr_clk(8, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140109-301220: MUNICIPALIDAD DISTRITAL DE NUEVA ARICA
+                                    09: HUANCAVELICA
                                     
                                 </td>
                                 <td>
-                                    902,164
+                                    415,790,171
                                 </td>
                                 <td>
-                                    8,383,231
+                                    1,067,705,959
                                 </td>
                                 <td>
-                                    7,951,937
+                                    972,726,687
                                 </td>
                                 <td>
-                                    4,506,756
+                                    832,743,004
                                 </td>
                                 <td>
-                                    3,892,458
+                                    753,110,015
                                 </td>
                                 <td>
-                                    3,827,329
+                                    623,771,653
                                 </td>
                                 <td>
-                                    3,822,116
+                                    596,573,570
                                 </td>
                                 <td>&nbsp;
-                                    45.7
+                                    58.4
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr9" onclick='kCod="301221";tr_clk(9, this)'
+                            <tr class="alt" id="tr9" onclick='kCod="10";tr_clk(9, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140110-301221: MUNICIPALIDAD DISTRITAL DE OYOTUN
+                                    10: HUANUCO
                                     
                                 </td>
                                 <td>
-                                    613,463
+                                    438,293,577
                                 </td>
                                 <td>
-                                    14,383,633
+                                    909,265,301
                                 </td>
                                 <td>
-                                    13,288,489
+                                    857,305,374
                                 </td>
                                 <td>
-                                    13,288,329
+                                    747,662,971
                                 </td>
                                 <td>
-                                    13,288,329
+                                    603,882,795
                                 </td>
                                 <td>
-                                    13,034,246
+                                    540,252,846
                                 </td>
                                 <td>
-                                    13,019,105
+                                    530,104,326
                                 </td>
                                 <td>&nbsp;
-                                    90.6
+                                    59.4
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr10" onclick='kCod="301222";tr_clk(10, this)'
+                            <tr class="alt" id="tr10" onclick='kCod="11";tr_clk(10, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140111-301222: MUNICIPALIDAD DISTRITAL DE PICSI
+                                    11: ICA
                                     
                                 </td>
                                 <td>
-                                    3,542,772
+                                    719,753,443
                                 </td>
                                 <td>
-                                    5,016,329
+                                    1,772,156,500
                                 </td>
                                 <td>
-                                    4,901,054
+                                    1,677,020,997
                                 </td>
                                 <td>
-                                    4,879,507
+                                    1,339,045,264
                                 </td>
                                 <td>
-                                    4,879,507
+                                    1,174,292,221
                                 </td>
                                 <td>
-                                    4,813,156
+                                    1,121,118,331
                                 </td>
                                 <td>
-                                    4,811,650
+                                    1,081,173,168
                                 </td>
                                 <td>&nbsp;
-                                    96.0
+                                    63.3
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr11" onclick='kCod="301223";tr_clk(11, this)'
+                            <tr class="alt" id="tr11" onclick='kCod="12";tr_clk(11, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140112-301223: MUNICIPALIDAD DISTRITAL DE PIMENTEL
+                                    12: JUNIN
                                     
                                 </td>
                                 <td>
-                                    9,882,594
+                                    437,972,423
                                 </td>
                                 <td>
-                                    19,732,255
+                                    1,457,250,450
                                 </td>
                                 <td>
-                                    19,500,121
+                                    1,299,341,348
                                 </td>
                                 <td>
-                                    18,618,035
+                                    1,043,103,724
                                 </td>
                                 <td>
-                                    10,022,036
+                                    931,798,393
                                 </td>
                                 <td>
-                                    9,717,720
+                                    668,564,241
                                 </td>
                                 <td>
-                                    9,704,420
+                                    637,040,539
                                 </td>
                                 <td>&nbsp;
-                                    49.2
+                                    45.9
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr12" onclick='kCod="301224";tr_clk(12, this)'
+                            <tr class="alt" id="tr12" onclick='kCod="13";tr_clk(12, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140113-301224: MUNICIPALIDAD DISTRITAL DE REQUE
+                                    13: LA LIBERTAD
                                     
                                 </td>
                                 <td>
-                                    245,852
+                                    508,025,863
                                 </td>
                                 <td>
-                                    1,509,871
+                                    1,782,517,778
                                 </td>
                                 <td>
-                                    1,411,940
+                                    1,637,427,422
                                 </td>
                                 <td>
-                                    798,153
+                                    1,299,569,154
                                 </td>
                                 <td>
-                                    778,220
+                                    1,061,661,275
                                 </td>
                                 <td>
-                                    593,095
+                                    934,277,487
                                 </td>
                                 <td>
-                                    591,215
+                                    910,967,449
                                 </td>
                                 <td>&nbsp;
-                                    39.3
+                                    52.4
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr13" onclick='kCod="301225";tr_clk(13, this)'
+                            <tr class="alt" id="tr13" onclick='kCod="14";tr_clk(13, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140114-301225: MUNICIPALIDAD DISTRITAL DE SANTA ROSA
+                                    14: LAMBAYEQUE
                                     
                                 </td>
                                 <td>
-                                    333,498
+                                    188,653,665
                                 </td>
                                 <td>
-                                    3,240,305
+                                    520,227,220
                                 </td>
                                 <td>
-                                    2,725,369
+                                    465,859,841
                                 </td>
                                 <td>
-                                    2,644,196
+                                    398,492,205
                                 </td>
                                 <td>
-                                    2,589,287
+                                    343,585,425
                                 </td>
                                 <td>
-                                    2,501,735
+                                    307,938,387
                                 </td>
                                 <td>
-                                    2,259,905
+                                    305,896,602
                                 </td>
                                 <td>&nbsp;
-                                    77.2
+                                    59.2
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr14" onclick='kCod="301226";tr_clk(14, this)'
+                            <tr class="alt" id="tr14" onclick='kCod="15";tr_clk(14, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140115-301226: MUNICIPALIDAD DISTRITAL DE ZAÑA
+                                    15: LIMA
                                     
                                 </td>
                                 <td>
-                                    2,078,222
+                                    1,611,872,342
                                 </td>
                                 <td>
-                                    13,040,525
+                                    3,630,980,080
                                 </td>
                                 <td>
-                                    12,733,635
+                                    3,317,860,831
                                 </td>
                                 <td>
-                                    6,625,027
+                                    2,736,594,443
                                 </td>
                                 <td>
-                                    6,625,027
+                                    2,622,872,399
                                 </td>
                                 <td>
-                                    6,271,474
+                                    2,340,809,726
                                 </td>
                                 <td>
-                                    6,198,785
+                                    2,262,188,744
                                 </td>
                                 <td>&nbsp;
-                                    48.1
+                                    64.5
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr15" onclick='kCod="301227";tr_clk(15, this)'
+                            <tr class="alt" id="tr15" onclick='kCod="16";tr_clk(15, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140116-301227: MUNICIPALIDAD DISTRITAL DE CAYALTI
+                                    16: LORETO
                                     
                                 </td>
                                 <td>
-                                    614,068
+                                    557,969,544
                                 </td>
                                 <td>
-                                    7,024,074
+                                    1,429,573,237
                                 </td>
                                 <td>
-                                    6,547,788
+                                    1,221,222,783
                                 </td>
                                 <td>
-                                    6,237,891
+                                    982,149,614
                                 </td>
                                 <td>
-                                    3,105,450
+                                    921,526,117
                                 </td>
                                 <td>
-                                    3,098,410
+                                    839,814,347
                                 </td>
                                 <td>
-                                    3,094,076
+                                    814,249,899
                                 </td>
                                 <td>&nbsp;
-                                    44.1
+                                    58.7
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr16" onclick='kCod="301228";tr_clk(16, this)'
+                            <tr class="alt" id="tr16" onclick='kCod="17";tr_clk(16, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140117-301228: MUNICIPALIDAD DISTRITAL DE PATAPO
+                                    17: MADRE DE DIOS
                                     
                                 </td>
                                 <td>
-                                    1,136,559
+                                    59,743,997
                                 </td>
                                 <td>
-                                    16,687,327
+                                    129,620,368
                                 </td>
                                 <td>
-                                    15,688,122
+                                    116,146,755
                                 </td>
                                 <td>
-                                    3,081,450
+                                    97,985,799
                                 </td>
                                 <td>
-                                    3,081,450
+                                    85,446,866
                                 </td>
                                 <td>
-                                    3,000,275
+                                    70,443,095
                                 </td>
                                 <td>
-                                    3,000,275
+                                    66,913,511
                                 </td>
                                 <td>&nbsp;
-                                    18.0
+                                    54.3
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr17" onclick='kCod="301229";tr_clk(17, this)'
+                            <tr class="alt" id="tr17" onclick='kCod="18";tr_clk(17, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140118-301229: MUNICIPALIDAD DISTRITAL DE POMALCA
+                                    18: MOQUEGUA
                                     
                                 </td>
                                 <td>
-                                    357,270
+                                    553,029,078
                                 </td>
                                 <td>
-                                    1,405,694
+                                    1,074,344,541
                                 </td>
                                 <td>
-                                    651,026
+                                    935,572,260
                                 </td>
                                 <td>
-                                    487,526
+                                    800,623,536
                                 </td>
                                 <td>
-                                    487,492
+                                    778,929,109
                                 </td>
                                 <td>
-                                    455,492
+                                    640,472,027
                                 </td>
                                 <td>
-                                    428,503
+                                    621,627,442
                                 </td>
                                 <td>&nbsp;
-                                    32.4
+                                    59.6
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr18" onclick='kCod="301230";tr_clk(18, this)'
+                            <tr class="alt" id="tr18" onclick='kCod="19";tr_clk(18, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140119-301230: MUNICIPALIDAD DISTRITAL DE PUCALA
+                                    19: PASCO
                                     
                                 </td>
                                 <td>
-                                    1,501,188
+                                    143,620,273
                                 </td>
                                 <td>
-                                    5,104,818
+                                    571,404,108
                                 </td>
                                 <td>
-                                    4,273,530
+                                    506,547,067
                                 </td>
                                 <td>
-                                    3,997,500
+                                    379,567,183
                                 </td>
                                 <td>
-                                    3,918,931
+                                    292,921,449
                                 </td>
                                 <td>
-                                    3,916,894
+                                    259,342,663
                                 </td>
                                 <td>
-                                    3,856,894
+                                    243,908,202
                                 </td>
                                 <td>&nbsp;
-                                    76.7
+                                    45.4
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr19" onclick='kCod="301231";tr_clk(19, this)'
+                            <tr class="alt" id="tr19" onclick='kCod="20";tr_clk(19, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140120-301231: MUNICIPALIDAD DISTRITAL DE TUMAN
+                                    20: PIURA
                                     
                                 </td>
                                 <td>
-                                    3,260,838
+                                    825,989,597
                                 </td>
                                 <td>
-                                    4,218,522
+                                    1,520,318,388
                                 </td>
                                 <td>
-                                    3,921,876
+                                    1,382,911,520
                                 </td>
                                 <td>
-                                    3,921,876
+                                    1,231,860,871
                                 </td>
                                 <td>
-                                    3,779,695
+                                    1,136,609,086
                                 </td>
                                 <td>
-                                    2,689,090
+                                    990,768,779
                                 </td>
                                 <td>
-                                    2,689,090
+                                    976,835,659
                                 </td>
                                 <td>&nbsp;
-                                    63.7
+                                    65.2
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr20" onclick='kCod="301232";tr_clk(20, this)'
+                            <tr class="alt" id="tr20" onclick='kCod="21";tr_clk(20, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140201-301232: MUNICIPALIDAD PROVINCIAL DE FERREÑAFE
+                                    21: PUNO
                                     
                                 </td>
                                 <td>
-                                    5,960,338
+                                    472,989,695
                                 </td>
                                 <td>
-                                    26,697,558
+                                    1,397,070,058
                                 </td>
                                 <td>
-                                    23,741,971
+                                    1,273,266,577
                                 </td>
                                 <td>
-                                    22,348,225
+                                    1,076,012,448
                                 </td>
                                 <td>
-                                    16,095,043
+                                    983,578,890
                                 </td>
                                 <td>
-                                    15,688,598
+                                    874,534,745
                                 </td>
                                 <td>
-                                    15,625,123
+                                    820,260,704
                                 </td>
                                 <td>&nbsp;
-                                    58.8
+                                    62.6
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr21" onclick='kCod="301233";tr_clk(21, this)'
+                            <tr class="alt" id="tr21" onclick='kCod="22";tr_clk(21, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140202-301233: MUNICIPALIDAD DISTRITAL DE KAÑARIS
+                                    22: SAN MARTIN
                                     
                                 </td>
                                 <td>
-                                    2,100,216
+                                    290,342,216
                                 </td>
                                 <td>
-                                    7,387,267
+                                    662,340,583
                                 </td>
                                 <td>
-                                    7,141,049
+                                    611,188,592
                                 </td>
                                 <td>
-                                    6,924,575
+                                    554,471,019
                                 </td>
                                 <td>
-                                    6,924,575
+                                    501,747,383
                                 </td>
                                 <td>
-                                    6,323,960
+                                    464,890,412
                                 </td>
                                 <td>
-                                    6,233,242
+                                    446,279,450
                                 </td>
                                 <td>&nbsp;
-                                    85.6
+                                    70.2
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr22" onclick='kCod="301234";tr_clk(22, this)'
+                            <tr class="alt" id="tr22" onclick='kCod="23";tr_clk(22, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140203-301234: MUNICIPALIDAD DISTRITAL DE INCAHUASI
+                                    23: TACNA
                                     
                                 </td>
                                 <td>
-                                    4,748,912
+                                    497,348,815
                                 </td>
                                 <td>
-                                    8,685,970
+                                    1,071,694,483
                                 </td>
                                 <td>
-                                    8,224,628
+                                    977,500,945
                                 </td>
                                 <td>
-                                    8,175,602
+                                    921,273,777
                                 </td>
                                 <td>
-                                    6,314,784
+                                    887,648,344
                                 </td>
                                 <td>
-                                    5,812,983
+                                    802,063,423
                                 </td>
                                 <td>
-                                    5,812,173
+                                    730,561,085
                                 </td>
                                 <td>&nbsp;
-                                    66.9
+                                    74.8
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr23" onclick='kCod="301235";tr_clk(23, this)'
+                            <tr class="alt" id="tr23" onclick='kCod="24";tr_clk(23, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140204-301235: MUNICIPALIDAD DISTRITAL DE MANUEL ANTONIO MESONES MURO
+                                    24: TUMBES
                                     
                                 </td>
                                 <td>
-                                    888,814
+                                    87,542,653
                                 </td>
                                 <td>
-                                    2,429,360
+                                    177,931,652
                                 </td>
                                 <td>
-                                    1,888,580
+                                    150,802,230
                                 </td>
                                 <td>
-                                    795,890
+                                    130,670,614
                                 </td>
                                 <td>
-                                    795,890
+                                    118,071,969
                                 </td>
                                 <td>
-                                    753,390
+                                    114,999,454
                                 </td>
                                 <td>
-                                    753,390
+                                    89,057,141
                                 </td>
                                 <td>&nbsp;
-                                    31.0
+                                    64.6
                                 </td>
                             </tr>
                             
                         
-                            <tr class="alt" id="tr24" onclick='kCod="301236";tr_clk(24, this)'
+                            <tr class="alt" id="tr24" onclick='kCod="25";tr_clk(24, this)'
                                 onmouseover="tr_over(this)" onmouseout="tr_out(this)">
                                 
                                 <td align="left">
-                                    140205-301236: MUNICIPALIDAD DISTRITAL DE PITIPO
+                                    25: UCAYALI
                                     
                                 </td>
                                 <td>
-                                    1,847,789
+                                    164,619,643
                                 </td>
                                 <td>
-                                    16,028,031
+                                    519,333,785
                                 </td>
                                 <td>
-                                    14,950,060
+                                    466,803,859
                                 </td>
                                 <td>
-                                    8,470,968
+                                    381,926,518
                                 </td>
                                 <td>
-                                    7,761,897
+                                    348,166,981
                                 </td>
                                 <td>
-                                    7,549,410
+                                    318,867,574
                                 </td>
                                 <td>
-                                    7,481,970
-                                </td>
-                                <td>&nbsp;
-                                    47.1
-                                </td>
-                            </tr>
-                            
-                        
-                            <tr class="alt" id="tr25" onclick='kCod="301237";tr_clk(25, this)'
-                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
-                                
-                                <td align="left">
-                                    140206-301237: MUNICIPALIDAD DISTRITAL DE PUEBLO NUEVO
-                                    
-                                </td>
-                                <td>
-                                    1,266,878
-                                </td>
-                                <td>
-                                    5,584,765
-                                </td>
-                                <td>
-                                    4,863,077
-                                </td>
-                                <td>
-                                    4,711,070
-                                </td>
-                                <td>
-                                    4,706,157
-                                </td>
-                                <td>
-                                    3,299,581
-                                </td>
-                                <td>
-                                    3,294,669
+                                    259,743,650
                                 </td>
                                 <td>&nbsp;
-                                    59.1
-                                </td>
-                            </tr>
-                            
-                        
-                            <tr class="alt" id="tr26" onclick='kCod="301238";tr_clk(26, this)'
-                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
-                                
-                                <td align="left">
-                                    140301-301238: MUNICIPALIDAD PROVINCIAL DE LAMBAYEQUE
-                                    
-                                </td>
-                                <td>
-                                    28,913,173
-                                </td>
-                                <td>
-                                    59,336,848
-                                </td>
-                                <td>
-                                    52,604,824
-                                </td>
-                                <td>
-                                    45,424,913
-                                </td>
-                                <td>
-                                    30,429,793
-                                </td>
-                                <td>
-                                    27,826,242
-                                </td>
-                                <td>
-                                    27,824,154
-                                </td>
-                                <td>&nbsp;
-                                    46.9
-                                </td>
-                            </tr>
-                            
-                        
-                            <tr class="alt" id="tr27" onclick='kCod="301239";tr_clk(27, this)'
-                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
-                                
-                                <td align="left">
-                                    140302-301239: MUNICIPALIDAD DISTRITAL DE CHOCHOPE
-                                    
-                                </td>
-                                <td>
-                                    347,335
-                                </td>
-                                <td>
-                                    1,604,737
-                                </td>
-                                <td>
-                                    1,512,089
-                                </td>
-                                <td>
-                                    1,512,089
-                                </td>
-                                <td>
-                                    1,512,089
-                                </td>
-                                <td>
-                                    1,508,339
-                                </td>
-                                <td>
-                                    1,505,339
-                                </td>
-                                <td>&nbsp;
-                                    94.0
-                                </td>
-                            </tr>
-                            
-                        
-                            <tr class="alt" id="tr28" onclick='kCod="301240";tr_clk(28, this)'
-                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
-                                
-                                <td align="left">
-                                    140303-301240: MUNICIPALIDAD DISTRITAL DE ILLIMO
-                                    
-                                </td>
-                                <td>
-                                    7,574,242
-                                </td>
-                                <td>
-                                    22,260,573
-                                </td>
-                                <td>
-                                    21,529,211
-                                </td>
-                                <td>
-                                    19,996,762
-                                </td>
-                                <td>
-                                    19,487,687
-                                </td>
-                                <td>
-                                    18,368,210
-                                </td>
-                                <td>
-                                    18,366,280
-                                </td>
-                                <td>&nbsp;
-                                    82.5
-                                </td>
-                            </tr>
-                            
-                        
-                            <tr class="alt" id="tr29" onclick='kCod="301241";tr_clk(29, this)'
-                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
-                                
-                                <td align="left">
-                                    140304-301241: MUNICIPALIDAD DISTRITAL DE JAYANCA
-                                    
-                                </td>
-                                <td>
-                                    5,422,809
-                                </td>
-                                <td>
-                                    7,476,258
-                                </td>
-                                <td>
-                                    7,023,658
-                                </td>
-                                <td>
-                                    6,436,237
-                                </td>
-                                <td>
-                                    5,132,657
-                                </td>
-                                <td>
-                                    4,723,263
-                                </td>
-                                <td>
-                                    4,711,492
-                                </td>
-                                <td>&nbsp;
-                                    63.2
-                                </td>
-                            </tr>
-                            
-                        
-                            <tr class="alt" id="tr30" onclick='kCod="301242";tr_clk(30, this)'
-                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
-                                
-                                <td align="left">
-                                    140305-301242: MUNICIPALIDAD DISTRITAL DE MOCHUMI
-                                    
-                                </td>
-                                <td>
-                                    5,027,529
-                                </td>
-                                <td>
-                                    14,240,083
-                                </td>
-                                <td>
-                                    5,745,779
-                                </td>
-                                <td>
-                                    5,144,538
-                                </td>
-                                <td>
-                                    5,144,538
-                                </td>
-                                <td>
-                                    4,984,356
-                                </td>
-                                <td>
-                                    4,975,545
-                                </td>
-                                <td>&nbsp;
-                                    35.0
-                                </td>
-                            </tr>
-                            
-                        
-                            <tr class="alt" id="tr31" onclick='kCod="301243";tr_clk(31, this)'
-                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
-                                
-                                <td align="left">
-                                    140306-301243: MUNICIPALIDAD DISTRITAL DE MORROPE
-                                    
-                                </td>
-                                <td>
-                                    8,609,506
-                                </td>
-                                <td>
-                                    19,739,360
-                                </td>
-                                <td>
-                                    18,281,137
-                                </td>
-                                <td>
-                                    17,614,403
-                                </td>
-                                <td>
-                                    17,539,292
-                                </td>
-                                <td>
-                                    7,833,742
-                                </td>
-                                <td>
-                                    7,376,405
-                                </td>
-                                <td>&nbsp;
-                                    39.7
-                                </td>
-                            </tr>
-                            
-                        
-                            <tr class="alt" id="tr32" onclick='kCod="301244";tr_clk(32, this)'
-                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
-                                
-                                <td align="left">
-                                    140307-301244: MUNICIPALIDAD DISTRITAL DE MOTUPE
-                                    
-                                </td>
-                                <td>
-                                    7,087,545
-                                </td>
-                                <td>
-                                    10,128,007
-                                </td>
-                                <td>
-                                    9,942,870
-                                </td>
-                                <td>
-                                    8,174,754
-                                </td>
-                                <td>
-                                    8,153,949
-                                </td>
-                                <td>
-                                    6,274,286
-                                </td>
-                                <td>
-                                    6,264,835
-                                </td>
-                                <td>&nbsp;
-                                    62.0
-                                </td>
-                            </tr>
-                            
-                        
-                            <tr class="alt" id="tr33" onclick='kCod="301245";tr_clk(33, this)'
-                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
-                                
-                                <td align="left">
-                                    140308-301245: MUNICIPALIDAD DISTRITAL DE OLMOS
-                                    
-                                </td>
-                                <td>
-                                    15,524,602
-                                </td>
-                                <td>
-                                    44,250,098
-                                </td>
-                                <td>
-                                    32,561,189
-                                </td>
-                                <td>
-                                    22,470,863
-                                </td>
-                                <td>
-                                    19,305,705
-                                </td>
-                                <td>
-                                    15,565,512
-                                </td>
-                                <td>
-                                    15,557,692
-                                </td>
-                                <td>&nbsp;
-                                    35.2
-                                </td>
-                            </tr>
-                            
-                        
-                            <tr class="alt" id="tr34" onclick='kCod="301246";tr_clk(34, this)'
-                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
-                                
-                                <td align="left">
-                                    140309-301246: MUNICIPALIDAD DISTRITAL DE PACORA
-                                    
-                                </td>
-                                <td>
-                                    777,079
-                                </td>
-                                <td>
-                                    6,688,276
-                                </td>
-                                <td>
-                                    5,770,573
-                                </td>
-                                <td>
-                                    5,770,573
-                                </td>
-                                <td>
-                                    5,762,810
-                                </td>
-                                <td>
-                                    2,790,044
-                                </td>
-                                <td>
-                                    2,785,883
-                                </td>
-                                <td>&nbsp;
-                                    41.7
-                                </td>
-                            </tr>
-                            
-                        
-                            <tr class="alt" id="tr35" onclick='kCod="301247";tr_clk(35, this)'
-                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
-                                
-                                <td align="left">
-                                    140310-301247: MUNICIPALIDAD DISTRITAL DE SALAS
-                                    
-                                </td>
-                                <td>
-                                    1,640,131
-                                </td>
-                                <td>
-                                    10,746,514
-                                </td>
-                                <td>
-                                    10,677,535
-                                </td>
-                                <td>
-                                    10,181,720
-                                </td>
-                                <td>
-                                    10,088,191
-                                </td>
-                                <td>
-                                    9,014,772
-                                </td>
-                                <td>
-                                    9,003,429
-                                </td>
-                                <td>&nbsp;
-                                    83.9
-                                </td>
-                            </tr>
-                            
-                        
-                            <tr class="alt" id="tr36" onclick='kCod="301248";tr_clk(36, this)'
-                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
-                                
-                                <td align="left">
-                                    140311-301248: MUNICIPALIDAD DISTRITAL DE SAN JOSE
-                                    
-                                </td>
-                                <td>
-                                    1,829,512
-                                </td>
-                                <td>
-                                    3,690,767
-                                </td>
-                                <td>
-                                    3,431,991
-                                </td>
-                                <td>
-                                    2,186,445
-                                </td>
-                                <td>
-                                    2,164,548
-                                </td>
-                                <td>
-                                    1,973,337
-                                </td>
-                                <td>
-                                    1,973,337
-                                </td>
-                                <td>&nbsp;
-                                    53.5
-                                </td>
-                            </tr>
-                            
-                        
-                            <tr class="alt" id="tr37" onclick='kCod="301249";tr_clk(37, this)'
-                                onmouseover="tr_over(this)" onmouseout="tr_out(this)">
-                                
-                                <td align="left">
-                                    140312-301249: MUNICIPALIDAD DISTRITAL DE TUCUME
-                                    
-                                </td>
-                                <td>
-                                    5,771,237
-                                </td>
-                                <td>
-                                    10,042,970
-                                </td>
-                                <td>
-                                    8,424,301
-                                </td>
-                                <td>
-                                    6,351,449
-                                </td>
-                                <td>
-                                    4,832,909
-                                </td>
-                                <td>
-                                    4,714,038
-                                </td>
-                                <td>
-                                    4,714,037
-                                </td>
-                                <td>&nbsp;
-                                    46.9
+                                    61.4
                                 </td>
                             </tr>
                             

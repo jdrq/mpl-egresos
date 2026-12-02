@@ -3,7 +3,7 @@
 // Versión 2.0 — Julio 2026
 // Bloques: B1 KPIs+Donuts · B2 Ranking · B3 Top Proyectos · B4 Riesgo
 //          B5 Rubro · B6 Fuente · B7 Función · B8 Histórico
-// B2 = ranking municipal por año (devengado Ene–Nov, ver CORTE) + gráfico lineal MPL
+// B2 = ranking municipal por año (devengado Ene–Dic, ver CORTE) + gráfico lineal MPL
 // Fuente: MEF Consulta Amigable de Gastos — Solo Proyectos
 // ============================================================
 "use strict";
@@ -15,7 +15,7 @@
 //     · data/ranking_historico.json      (python scripts/generar_ranking_historico.py <mes>)
 //   Ej. cierre de diciembre → { mes:12, corto:"Dic", largo:"diciembre" }
 // ══════════════════════════════════════════════════════════════
-const CORTE = { mes:11, corto:"Nov", largo:"noviembre" };
+const CORTE = { mes:12, corto:"Dic", largo:"diciembre" };
 
 // ── Utilidades ───────────────────────────────────────────────
 const $ = id => document.getElementById(id);

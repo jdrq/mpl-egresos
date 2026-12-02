@@ -38,7 +38,7 @@ HIST = BASE / "historicos"
 SALIDA = BASE / "data" / "ranking_historico.json"
 CONTROL = BASE / "data" / "historico_egresos.json"   # totales MPL ya conocidos (control cruzado)
 
-CORTE_MES = 11              # ◄ ÚNICO valor a cambiar cada mes (9=Set, 10=Oct, 11=Nov, 12=Dic)
+CORTE_MES = 12              # ◄ ÚNICO valor a cambiar cada mes (9=Set, 10=Oct, 11=Nov, 12=Dic)
 MESES = {10: "octubre", 11: "noviembre", 12: "diciembre"}
 ABREV = {9: "Set", 10: "Oct", 11: "Nov", 12: "Dic"}
 LARGO = {9: "setiembre", 10: "octubre", 11: "noviembre", 12: "diciembre"}

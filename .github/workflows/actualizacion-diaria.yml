@@ -26,7 +26,7 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20        # red de seguridad de todo el job
+    timeout-minutes: 40        # red de seguridad de todo el job
     steps:
       - name: Traer el repositorio
         uses: actions/checkout@v4
@@ -42,7 +42,7 @@ jobs:
           playwright install --with-deps chromium
 
       - name: Descargar, validar y subir
-        timeout-minutes: 15    # si el MEF se cuelga, se corta y se avisa
+        timeout-minutes: 35    # si el MEF se cuelga, se corta y se avisa
         env:
           PUBLICAR: ${{ github.event.inputs.publicar }}
         run: |

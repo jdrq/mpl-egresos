@@ -91,6 +91,8 @@ except ImportError:
 RAIZ            = Path(__file__).resolve().parent.parent
 CARPETA_DESTINO = RAIZ / "xls"  # el index.html hace fetch("xls/archivo.xls")
 PERU            = timezone(timedelta(hours=-5))
+RONDAS          = 3    # vueltas completas sobre los archivos que aun faltan (navegador nuevo en cada una)
+PAUSA_RONDAS    = 60   # segundos de espera entre rondas (deja respirar al portal del MEF)
 EN_ACTIONS      = os.environ.get("GITHUB_ACTIONS") == "true"
 ANIO            = "2026"   # FIJO a proposito: se cambia a mano en enero, junto con el dashboard
 URL_BASE        = (
@@ -379,6 +381,22 @@ def git_push_automatico():
 # --------------------------------------------------------------------
 # VALIDACION DEL CONTENIDO (compuerta antes de Git)
 # --------------------------------------------------------------------
+def detectar_tipo(html):
+    """Tipo real de un XLS del MEF segun la 1a celda del encabezado (misma logica que app.js)."""
+    for fila in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S):
+        celdas = re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", fila, re.S)
+        if not celdas:
+            continue
+        d = re.sub(r"<[^>]+>", "", celdas[0]).replace("&nbsp;", "").strip()
+        if re.match(r"^Rubro$", d, re.I):                 return "rubro"
+        if re.match(r"^Fuente de Financiamiento", d, re.I): return "fuente"
+        if re.match(r"^Funci", d, re.I):                  return "funcion"
+        if re.match(r"^Proyecto$", d, re.I):              return "proyecto"
+        if re.match(r"^Categor", d, re.I):                return "categoria"
+        if re.match(r"^Municipalidad$", d, re.I):         return "ranking"
+    return None
+
+
 def validar_contenido(nombre):
     """Devuelve None si el archivo es valido, o un texto con el problema.
     Un archivo 'vacio' o de otro anio NO debe publicarse (pisaria datos buenos)."""
@@ -391,6 +409,10 @@ def validar_contenido(nombre):
         t = b.decode("utf-8")
     except UnicodeDecodeError:
         t = b.decode("latin-1")
+    esperado = nombre.replace(".xls", "")
+    real = detectar_tipo(t)
+    if real != esperado:
+        return f"tipo esperado '{esperado}' pero el contenido es '{real}' (el pivote no se aplico)"
     if len(b) < 5000:
         return f"tamano sospechoso ({len(b)} bytes)"
     plano = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t))   # sin etiquetas HTML
@@ -637,45 +659,56 @@ def main():
     exitosos   = []   # nombres
     fallidos   = []
     duplicados = []   # nombres que salieron con hash repetido
+    hashes_vistos = {}  # hash -> primer nombre que lo produjo (de los ya ACEPTADOS)
+    pendientes = list(TAREAS)
 
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=headless, slow_mo=0 if headless else 200)
-        page    = browser.new_page(viewport={"width": 1366, "height": 900}, locale="es-PE")
-        page.set_default_timeout(30000)
+    for ronda in range(1, RONDAS + 1):
+        if ronda > 1:
+            print(f"\n>>> RONDA {ronda}/{RONDAS}: reintento de {[n for n, _ in pendientes]} "
+                  f"con navegador NUEVO tras {PAUSA_RONDAS}s de espera")
+            time.sleep(PAUSA_RONDAS)
+        fallidos, duplicados = [], []
 
-        hashes_vistos = {}  # hash -> primer nombre que lo produjo
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=headless, slow_mo=0 if headless else 200)
+            page    = browser.new_page(viewport={"width": 1366, "height": 900}, locale="es-PE")
+            page.set_default_timeout(30000)
 
-        for i, (nombre, fn) in enumerate(TAREAS, 1):
-            print(f"\n[{i}/{len(TAREAS)}] {nombre}")
-            print("-" * 40)
-            try:
-                _, h = intentar(page, nombre, fn)
+            for i, (nombre, fn) in enumerate(pendientes, 1):
+                print(f"\n[{i}/{len(pendientes)}] {nombre}")
+                print("-" * 40)
+                try:
+                    _, h = intentar(page, nombre, fn)
 
-                if h in hashes_vistos:
-                    print(f"  [ERROR] {nombre} salio IDENTICO a "
-                          f"{hashes_vistos[h]} (md5 {h[:8]}...). "
-                          f"El pivote de dimension no registro.")
-                    duplicados.append(nombre)
-                    fallidos.append(nombre)
-                    continue
-                hashes_vistos[h] = nombre
+                    if h in hashes_vistos:
+                        print(f"  [ERROR] {nombre} salio IDENTICO a "
+                              f"{hashes_vistos[h]} (md5 {h[:8]}...). "
+                              f"El pivote de dimension no registro.")
+                        duplicados.append(nombre)
+                        fallidos.append(nombre)
+                        continue
 
-                problema = validar_contenido(nombre)
-                if problema:
-                    print(f"  [ERROR] {nombre} no paso la validacion: {problema}")
-                    fallidos.append(nombre)
-                else:
+                    problema = validar_contenido(nombre)
+                    if problema:
+                        print(f"  [ERROR] {nombre} no paso la validacion: {problema}")
+                        fallidos.append(nombre)
+                        continue
+
+                    hashes_vistos[h] = nombre
                     exitosos.append(nombre)
+                    time.sleep(2)  # pausa entre archivos, respiro para el servidor MEF
+                except Exception as e:
+                    print(f"  [ERROR] {nombre}: {e}")
+                    fallidos.append(nombre)
+                    # No se detiene el lote -- sigue con el siguiente archivo.
 
-                time.sleep(2)  # pausa entre archivos, respiro para el servidor MEF
-            except Exception as e:
-                print(f"  [ERROR] {nombre}: {e}")
-                fallidos.append(nombre)
-                # No se detiene el lote -- sigue con el siguiente archivo.
+            if not sin_pausa and ronda == RONDAS:
+                input("\nPresiona ENTER para cerrar el navegador...")
+            browser.close()
 
-        if not sin_pausa:
-            input("\nPresiona ENTER para cerrar el navegador...")
-        browser.close()
+        pendientes = [(n, f) for n, f in TAREAS if n not in exitosos]
+        if not pendientes:
+            break
 
     # -- Resumen ---------------------------------------------------
     print("\n" + "=" * 60)

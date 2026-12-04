@@ -250,6 +250,37 @@ def seleccionar_solo_proyectos(fl, page, intentos=3, espera_verificacion=12):
     )
 
 
+# --------------------------------------------------------------------
+# ESPERA DEL POSTBACK TRAS EL CLIC (v4 - 04-dic-2026)
+# El portal del MEF a veces tarda 5-8 s (o mas) en responder al clic de un pivote. Con una espera
+# fija (networkidle 5 s + 1.5 s) el script exportaba la tabla ANTERIOR: el sintoma era un archivo
+# 'proyecto' identico a 'ranking'. Ahora se espera la RESPUESTA REAL del servidor (el POST del
+# postback), tarde lo que tarde (hasta `timeout_ms`), y despues un margen para que se repinte.
+# Es una espera "blanda": si no llega ninguna respuesta no falla por si sola; la validacion del
+# CONTENIDO del archivo sigue siendo la red de seguridad.
+# --------------------------------------------------------------------
+def con_espera_postback(page, accion, host="mineco.gob.pe", timeout_ms=20000):
+    t0 = time.time()
+    try:
+        with page.expect_response(
+                lambda r: r.request.method == "POST" and host in r.url, timeout=timeout_ms):
+            accion()
+    except Exception as e:
+        if "Timeout" not in e.__class__.__name__:
+            raise                       # un fallo real del clic NO se esconde
+        print(f"  [AVISO] el portal no respondio al clic en {timeout_ms // 1000}s; "
+              f"se continua igual (la validacion del archivo decidira)")
+        return False
+    espera = time.time() - t0
+    try:
+        page.wait_for_load_state("networkidle", timeout=15000)
+    except Exception:
+        pass
+    time.sleep(2)                       # margen de repintado de la tabla
+    print(f"  -> el portal respondio a los {espera:.1f}s")
+    return True
+
+
 def clic_boton_dimension_con_checkpoint(fl, page, nombre_dimension, intentos=3):
     """
     Clickea el boton de dimension (Rubro, Categoria Presupuestal,
@@ -271,17 +302,21 @@ def clic_boton_dimension_con_checkpoint(fl, page, nombre_dimension, intentos=3):
     caliente que se calcula en backup_y_guardar().
     """
     locator = fl.get_by_role("button", name=nombre_dimension, exact=True)
-    if locator.count() == 0:
-        # Fallback: coincidencia parcial si el portal abrevia el nombre.
-        primera_palabra = nombre_dimension.split()[0]
-        print(f"  [AVISO] Boton '{nombre_dimension}' no encontrado exacto, "
-              f"probando '{primera_palabra}'...")
-        clic_con_reintento(fl, page, rol="button", nombre=primera_palabra,
-                            intentos=intentos, exacto=False)
-        return
 
-    clic_con_reintento(fl, page, rol="button", nombre=nombre_dimension,
-                        intentos=intentos, exacto=True)
+    def _clic():
+        if locator.count() == 0:
+            # Fallback: coincidencia parcial si el portal abrevia el nombre.
+            primera_palabra = nombre_dimension.split()[0]
+            print(f"  [AVISO] Boton '{nombre_dimension}' no encontrado exacto, "
+                  f"probando '{primera_palabra}'...")
+            clic_con_reintento(fl, page, rol="button", nombre=primera_palabra,
+                                intentos=intentos, exacto=False)
+        else:
+            clic_con_reintento(fl, page, rol="button", nombre=nombre_dimension,
+                                intentos=intentos, exacto=True)
+
+    # Un solo camino para el clic (con o sin fallback): se espera la respuesta REAL del servidor.
+    con_espera_postback(page, _clic)
 
 
 def fl(page):
@@ -588,7 +623,8 @@ def descargar_ranking(page):
     navegar_hasta_departamento(page)
     f = fl(page)
     print("  -> Boton 'Municipalidad' (sin seleccionar fila)")
-    clic_con_reintento(f, page, rol="button", nombre="Municipalidad", intentos=3)
+    con_espera_postback(page, lambda: clic_con_reintento(
+        f, page, rol="button", nombre="Municipalidad", intentos=3))
     time.sleep(1.5)
     return exportar(f, page, "ranking.xls")
 

@@ -563,6 +563,28 @@ def exportar(f, page, nombre_archivo):
     return backup_y_guardar(descarga, nombre_archivo)
 
 
+def esperar_fin_cargando(f, timeout_s=90):
+    """
+    (16-dic-2026, portado de mpjlo-egresos) El portal muestra "Cargando..." mientras
+    arma la tabla. Tras un pivote pesado (p. ej. Producto/Proyecto con muchos proyectos)
+    el POST responde rapido, pero la tabla tarda 5-10 s en pintarse; si se exporta en ese
+    momento sale la tabla ANTERIOR (el sintoma: proyecto.xls = ranking).
+    Aqui se espera a que el texto visible "Cargando..." desaparezca.
+    Espera "blanda": si vence el tiempo, sigue y la validacion de contenido decide.
+    """
+    t0 = time.time()
+    while time.time() - t0 < timeout_s:
+        try:
+            if "Cargando..." not in f.locator("body").inner_text(timeout=10_000):
+                time.sleep(1)       # margen de repintado
+                return True
+        except Exception:
+            pass
+        time.sleep(1)
+    print(f"  [AVISO] la tabla siguio 'Cargando...' {timeout_s}s; se continua igual")
+    return False
+
+
 # --------------------------------------------------------------------
 # DESCARGA DE CADA ARCHIVO
 # --------------------------------------------------------------------
@@ -572,6 +594,7 @@ def descargar_rubro(page):
     print("  -> Pivotando a 'Rubro'")
     clic_boton_dimension_con_checkpoint(f, page, "Rubro")
     time.sleep(1.5)
+    esperar_fin_cargando(f)
     return exportar(f, page, "rubro.xls")
 
 
@@ -581,6 +604,7 @@ def descargar_categoria(page):
     print("  -> Pivotando a 'Categoria Presupuestal'")
     clic_boton_dimension_con_checkpoint(f, page, "Categoría Presupuestal")
     time.sleep(1.5)
+    esperar_fin_cargando(f)
     return exportar(f, page, "categoria.xls")
 
 
@@ -593,6 +617,7 @@ def descargar_proyecto(page):
     print("  -> Pivotando a 'Producto/Proyecto'")
     clic_boton_dimension_con_checkpoint(f, page, "Producto/Proyecto")
     time.sleep(1.5)
+    esperar_fin_cargando(f)
     return exportar(f, page, "proyecto.xls")
 
 
@@ -602,6 +627,7 @@ def descargar_fuente(page):
     print("  -> Pivotando a 'Fuente'")
     clic_boton_dimension_con_checkpoint(f, page, "Fuente")
     time.sleep(1.5)
+    esperar_fin_cargando(f)
     return exportar(f, page, "fuente.xls")
 
 
@@ -611,6 +637,7 @@ def descargar_funcion(page):
     print("  -> Pivotando a 'Función'")
     clic_boton_dimension_con_checkpoint(f, page, "Función")
     time.sleep(1.5)
+    esperar_fin_cargando(f)
     return exportar(f, page, "funcion.xls")
 
 
@@ -626,6 +653,7 @@ def descargar_ranking(page):
     con_espera_postback(page, lambda: clic_con_reintento(
         f, page, rol="button", nombre="Municipalidad", intentos=3))
     time.sleep(1.5)
+    esperar_fin_cargando(f)
     return exportar(f, page, "ranking.xls")
 
 

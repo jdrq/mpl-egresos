@@ -144,7 +144,7 @@ body
 </style><body>
 	<table id="hd">
 		<tr>
-			<td colspan="9"><div class='title'><img src='../Images/Transparencia.gif' alt='' height='40' /><br /><br />Consulta Amigable</div><div class='subtitle'>Consulta de Ejecución del Gasto</div><br /><div class='fecha'>Fecha de la Consulta: 25-diciembre-2026</div><br /><b>Año de Ejecución: <span class='value'>2026</span><br />Incluye: <span class='value'>Sólo Proyectos</span></b></td>
+			<td colspan="9"><div class='title'><img src='../Images/Transparencia.gif' alt='' height='40' /><br /><br />Consulta Amigable</div><div class='subtitle'>Consulta de Ejecución del Gasto</div><br /><div class='fecha'>Fecha de la Consulta: 26-diciembre-2026</div><br /><b>Año de Ejecución: <span class='value'>2026</span><br />Incluye: <span class='value'>Sólo Proyectos</span></b></td>
 		</tr>
 	</table>
 	
@@ -163,22 +163,22 @@ body
                             48,594,496,937
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            79,976,253,623
+                            79,981,714,020
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            75,906,554,057
+                            75,904,144,830
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            70,079,246,850
+                            69,865,345,736
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            67,099,595,050
+                            67,104,080,480
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            63,406,046,257
+                            63,412,993,555
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            60,070,904,945
+                            60,081,900,240
                         </td>
                         <td align="right" style="width: 50px; white-space: nowrap">&nbsp;79.3</td>
                     </tr>
@@ -195,22 +195,22 @@ body
                             14,579,409,942
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="11">
-                            35,821,734,078
+                            35,827,194,475
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="12">
-                            33,306,069,797
+                            33,303,673,499
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="13">
-                            29,001,895,595
+                            28,976,842,452
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="14">
-                            27,220,959,556
+                            27,225,781,915
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="15">
-                            24,726,761,753
+                            24,730,780,670
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="16">
-                            23,249,859,218
+                            23,254,586,381
                         </td>
                         <td align="right" style="width: 50px; white-space: nowrap" tabindex="17">&nbsp;69.0</td>
                     </tr>
@@ -228,22 +228,22 @@ body
                             14,579,409,942
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            35,819,089,957
+                            35,824,550,354
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            33,303,652,017
+                            33,301,255,719
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            28,999,478,214
+                            28,974,425,071
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            27,218,542,175
+                            27,223,364,534
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            24,724,352,371
+                            24,728,371,288
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap">
-                            23,247,449,836
+                            23,252,176,999
                         </td>
                         <td align="right" style="width: 50px; white-space: nowrap">&nbsp;69.0</td>
                     </tr>
@@ -260,13 +260,13 @@ body
                             188,653,665
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="11">
-                            524,009,922
+                            524,152,238
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="12">
                             480,470,213
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="13">
-                            438,484,446
+                            438,187,215
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="14">
                             393,966,693
@@ -275,7 +275,7 @@ body
                             347,620,426
                         </td>
                         <td align="right" style="width: 100px; white-space: nowrap" tabindex="16">
-                            341,344,986
+                            341,668,292
                         </td>
                         <td align="right" style="width: 50px; white-space: nowrap" tabindex="17">&nbsp;66.3</td>
                     </tr>
